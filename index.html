@@ -3,90 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LBH Ahavah Pro Deo | Lembaga Bantuan Hukum</title>
+    <title>LBH Ahavah Pro Deo - Dashboard</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
-    <nav>
-        <div class="container">
-            <h1 class="logo">LBH <span>Keadilan</span></h1>
-            <ul>
-                <li><a href="#beranda">Beranda</a></li>
-                <li><a href="#visi-misi">Visi & Misi</a></li>
-                <li><a href="#dokumentasi">Dokumentasi</a></li>
-                <li><a href="#pendaftaran">Pendaftaran</a></li>
-                <li><a href="#kontak">Kontak</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <header id="beranda">
-        <div class="hero-content">
-            <h2>Keadilan Untuk Semua Lapisan Masyarakat</h2>
-            <p>Memberikan konsultasi dan bantuan hukum profesional secara integritas.</p>
-            <a href="#pendaftaran" class="btn-main">Ajukan Bantuan Hukum</a>
-        </div>
+    <header class="toolbar">
+        <div class="logo">LBH <span>Ahavah Pro Deo</span></div>
+        <nav class="menu-buttons">
+            <button class="tab-btn active" onclick="openTab(event, 'beranda')"><i class="fas fa-home"></i> Beranda</button>
+            <button class="tab-btn" onclick="openTab(event, 'visi-misi')"><i class="fas fa-bullseye"></i> Visi & Misi</button>
+            <button class="tab-btn" onclick="openTab(event, 'dokumentasi')"><i class="fas fa-camera"></i> Dokumentasi</button>
+            <button class="tab-btn" onclick="openTab(event, 'pendaftaran')"><i class="fas fa-edit"></i> Pendaftaran</button>
+            <button class="tab-btn" onclick="openTab(event, 'kontak')"><i class="fas fa-phone"></i> Kontak</button>
+        </nav>
     </header>
 
-    <section id="visi-misi" class="section">
-        <div class="container">
+    <main class="content-container">
+        
+        <div id="beranda" class="tab-content active">
+            <h2>Selamat Datang</h2>
+            <p>Pusat bantuan hukum untuk keadilan masyarakat.</p>
+            <div class="hero-box">
+                <h3>Bantuan Hukum Profesional</h3>
+                <p>Kami hadir untuk memberikan solusi hukum yang berintegritas.</p>
+            </div>
+        </div>
+
+        <div id="visi-misi" class="tab-content">
             <h2>Visi & Misi</h2>
-            <div class="flex-grid">
-                <div class="card">
-                    <i class="fas fa-eye"></i>
-                    <h3>Visi</h3>
-                    <p>Menjadi lembaga bantuan hukum yang terpercaya dalam menegakkan keadilan bagi masyarakat yang membutuhkan.</p>
-                </div>
-                <div class="card">
-                    <i class="fas fa-bullseye"></i>
-                    <h3>Misi</h3>
-                    <p>Memberikan edukasi hukum, pendampingan hukum yang jujur, serta memperjuangkan hak asasi manusia.</p>
-                </div>
+            <div class="card">
+                <h3>Visi</h3>
+                <p>Menjadi lembaga bantuan hukum terdepan dalam penegakan HAM.</p>
+                <br>
+                <h3>Misi</h3>
+                <p>1. Memberikan pendampingan hukum cuma-cuma.<br>2. Mengedukasi masyarakat sadar hukum.</p>
             </div>
         </div>
-    </section>
 
-    <section id="dokumentasi" class="section bg-light">
-        <div class="container">
-            <h2>Dokumentasi Kegiatan</h2>
-            <div class="gallery">
-                <div class="img-placeholder">Foto Kegiatan 1</div>
-                <div class="img-placeholder">Foto Kegiatan 2</div>
-                <div class="img-placeholder">Foto Kegiatan 3</div>
+        <div id="dokumentasi" class="tab-content">
+            <h2>Dokumentasi</h2>
+            <div class="gallery-grid">
+                <div class="photo">Foto Kegiatan 1</div>
+                <div class="photo">Foto Kegiatan 2</div>
+                <div class="photo">Foto Kegiatan 3</div>
             </div>
         </div>
-    </section>
 
-    <section id="pendaftaran" class="section">
-        <div class="container">
-            <h2>Formulir Pendaftaran Bantuan</h2>
-            <p>Silakan isi formulir singkat di bawah ini, tim kami akan segera menghubungi Anda.</p>
-            <form class="form-register">
-                <input type="text" placeholder="Nama Lengkap" required>
-                <input type="email" placeholder="Alamat Email" required>
-                <textarea placeholder="Ceritakan singkat permasalahan hukum Anda" rows="5"></textarea>
-                <button type="submit" class="btn-submit">Kirim Permohonan</button>
+        <div id="pendaftaran" class="tab-content">
+            <h2>Formulir Pendaftaran</h2>
+            <form class="simple-form">
+                <input type="text" placeholder="Nama Anda">
+                <textarea placeholder="Masalah Hukum"></textarea>
+                <button type="button">Kirim Sekarang</button>
             </form>
         </div>
-    </section>
 
-    <footer id="kontak">
-        <div class="container">
+        <div id="kontak" class="tab-content">
             <h2>Hubungi Kami</h2>
-            <p><i class="fas fa-map-marker-alt"></i> Jl. Keadilan Raya No. 123, Jakarta, Indonesia</p>
-            <p><i class="fas fa-phone"></i> +62 812 3456 7890</p>
-            <p><i class="fas fa-envelope"></i> info@lbhkeadilan.org</p>
-            <div class="socials">
-                <a href="#"><i class="fab fa-facebook"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-whatsapp"></i></a>
-            </div>
-            <hr>
-            <p>&copy; 2026 LBH Keadilan Bersama. All Rights Reserved.</p>
+            <p><i class="fas fa-envelope"></i> admin@lbhkeadilan.org</p>
+            <p><i class="fas fa-map-marker-alt"></i> Gedung Keadilan Lt. 2, Jakarta</p>
+            <p><i class="fab fa-whatsapp"></i> +62 812 3456 789</p>
         </div>
-    </footer>
 
+    </main>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+            document.getElementById(tabName).style.display = "block";
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.className += " active";
+        }
+    </script>
 </body>
 </html>
